@@ -239,7 +239,7 @@ Masukan dan saran pengembangan sangat terbuka.
 
 <div align="center">
 
-**Mhd Dimas Naufal**
+**Tim MIO**
 
 [GitHub](https://github.com/dimasnaufal18)
 
