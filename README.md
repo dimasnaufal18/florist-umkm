@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # Florist UMKM
 
@@ -8,7 +8,7 @@ Aplikasi web untuk membantu digitalisasi operasional toko bunga, mulai dari peng
 
 <br>
 
-![Version](https://img.shields.io/badge/Version-1.0.0-2563EB?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=for-the-badge)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -26,14 +26,16 @@ Aplikasi web untuk membantu digitalisasi operasional toko bunga, mulai dari peng
 | Informasi | Keterangan |
 |---|---|
 | Nama Aplikasi | Florist UMKM |
-| Versi Saat Ini | **v1.0.0** |
-| Status | Initial Development |
+| Versi Saat Ini | **v1.1.0** |
+| Status | Active Development |
 | Framework | Laravel 13 |
 | Database | MySQL 8.4 |
 
-Versi **v1.0.0** merupakan versi awal project Florist UMKM. Versi ini menjadi dasar pengembangan sistem dan akan diperbarui secara bertahap seiring penambahan fitur, penyempurnaan tampilan, serta peningkatan fungsionalitas aplikasi.
+Versi **v1.1.0** merupakan pembaruan yang berfokus pada pengembangan operasional utama toko bunga. Pada versi ini, sistem telah dilengkapi dengan pengelolaan katalog produk, zona pengiriman, pesanan, serta pembayaran.
 
-Perubahan versi berikutnya akan dicatat pada bagian [Riwayat Versi](#riwayat-versi).
+Project akan terus dikembangkan secara bertahap melalui penambahan fitur, penyempurnaan antarmuka, dan peningkatan fungsionalitas aplikasi.
+
+Perubahan setiap versi dicatat pada bagian [Riwayat Versi](#riwayat-versi).
 
 ## Tentang Project
 
@@ -61,15 +63,21 @@ Sistem ini dikembangkan untuk mengintegrasikan pengelolaan data produk, kategori
 - [x] Dashboard berdasarkan Role
 - [x] Manajemen Kategori (Create, Read, Update, Delete)
 - [x] Upload dan pengelolaan gambar kategori
+- [x] Manajemen Katalog Produk (CRUD)
+- [x] Manajemen Zona Pengiriman (CRUD)
+- [x] Manajemen Pesanan
+- [x] Pengelolaan Status Pesanan
+- [x] Manajemen Pembayaran
+- [x] Verifikasi dan Penolakan Pembayaran
+- [x] Riwayat Pembayaran
+- [x] Integrasi Navigasi Dashboard Admin
 
 ### Modul Pengembangan Berikutnya
 
-- [ ] Manajemen Katalog Produk
-- [ ] Manajemen Zona Pengiriman
-- [ ] Manajemen Pesanan
-- [ ] Manajemen Pembayaran
-- [ ] Proses Pengiriman
-- [ ] Riwayat dan Status Pesanan
+- [ ] Penyempurnaan Proses Pengiriman
+- [ ] Dashboard dan Laporan Operasional
+- [ ] Penyempurnaan Riwayat dan Pelacakan Pesanan
+- [ ] Pengujian dan penyempurnaan sistem secara menyeluruh
 
 > Daftar fitur akan diperbarui mengikuti perkembangan implementasi pada setiap versi.
 
@@ -108,6 +116,11 @@ florist-umkm/
 │   ├── css/
 │   ├── js/
 │   └── views/
+│       ├── dashboards/
+│       ├── delivery-zones/
+│       ├── orders/
+│       ├── payments/
+│       └── products/
 │
 ├── routes/
 ├── storage/
@@ -209,13 +222,20 @@ Akses aplikasi melalui:
 http://127.0.0.1:8000
 ```
 
+## Pengujian
+
+Untuk menjalankan automated test:
+
+```bash
+php artisan test
+```
+
 ## Riwayat Versi
 
 | Versi | Keterangan | Status |
 |---|---|---|
-| **v1.0.0** | Rilis awal project: autentikasi, role pengguna, dashboard, dan manajemen kategori | Current |
-
-Versi selanjutnya akan ditambahkan ke tabel ini setelah perubahan dan pengembangan terkait selesai.
+| **v1.1.0** | Pengembangan katalog produk, zona pengiriman, manajemen pesanan, pembayaran, dan verifikasi pembayaran | Latest |
+| **v1.0.0** | Rilis awal: autentikasi, role pengguna, dashboard, dan manajemen kategori | Previous |
 
 ## Skema Penomoran Versi
 
@@ -231,7 +251,7 @@ Contoh: `v1.0.0` → `v1.1.0` → `v1.1.1` → `v2.0.0`.
 
 ## Kontribusi dan Pengembangan
 
-Florist UMKM masih dikembangkan secara bertahap. Setiap pembaruan akan diarahkan untuk meningkatkan fungsionalitas, keamanan, dan kemudahan penggunaan aplikasi.
+Florist UMKM masih dikembangkan secara bertahap. Setiap pembaruan diarahkan untuk meningkatkan fungsionalitas, keamanan, dan kemudahan penggunaan aplikasi.
 
 Masukan dan saran pengembangan sangat terbuka.
 
@@ -249,7 +269,7 @@ Masukan dan saran pengembangan sangat terbuka.
 
 <div align="center">
 
-**Florist UMKM v1.0.0**
+**Florist UMKM v1.1.0**
 
 Digitalisasi Usaha Toko Bunga
 
