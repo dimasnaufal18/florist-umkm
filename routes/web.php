@@ -1,9 +1,12 @@
-
 <?php
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\ProductCatalogController;
+use App\Http\Controllers\DeliveryZoneController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\OrderController;
+use App\Http\Controllers\PaymentController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -63,6 +66,22 @@ Route::middleware('auth')->group(function () {
     Route::middleware('role:ADMIN')->group(function () {
 
         Route::resource('categories', CategoryController::class);
+        Route::resource('products', ProductCatalogController::class);
+        Route::resource('delivery-zones', DeliveryZoneController::class);
+        Route::resource('orders', OrderController::class);
+
+        Route::get('/payments', [PaymentController::class, 'index'])
+            ->name('payments.index');
+
+        Route::post('/orders/{order}/payments', [PaymentController::class, 'store'])
+            ->name('payments.store');
+
+        Route::patch('/payments/{payment}/verify', [PaymentController::class, 'verify'])
+            ->name('payments.verify');
+
+        Route::patch('/payments/{payment}/reject', [PaymentController::class, 'reject'])
+            ->name('payments.reject');
+
 
     });
 

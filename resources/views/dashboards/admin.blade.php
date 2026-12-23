@@ -130,20 +130,44 @@
             <div class="col-md-4">
                 <div class="border rounded p-3">
                     <h6 class="fw-bold">Data Master</h6>
-                    <p class="text-muted small mb-0">
-                        Kelola kategori, katalog produk, pelanggan, kurir, dan zona pengiriman.
+                    <p class="text-muted small mb-3">
+                        Kelola kategori dan katalog produk florist.
                     </p>
+
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="{{ route('categories.index') }}"
+                           class="btn btn-outline-primary btn-sm">
+                            Kelola Kategori
+                        </a>
+
+                        <a href="{{ route('products.index') }}"
+                           class="btn btn-primary btn-sm">
+                            Kelola Produk
+                        </a>
+                    </div>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="border rounded p-3">
-                    <h6 class="fw-bold">Manajemen Pesanan</h6>
-                    <p class="text-muted small mb-0">
-                        Pantau pesanan, pembayaran, dan proses transaksi.
-                    </p>
-                </div>
-            </div>
+    <div class="border rounded p-3 h-100">
+        <h6 class="fw-bold">Manajemen Pesanan</h6>
+        <p class="text-muted small mb-3">
+            Kelola pesanan pelanggan dan pantau seluruh transaksi pembayaran.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+            <a href="{{ route('orders.index') }}"
+               class="btn btn-outline-primary btn-sm">
+                Kelola Pesanan
+            </a>
+
+            <a href="{{ route('payments.index') }}"
+               class="btn btn-primary btn-sm">
+                Kelola Pembayaran
+            </a>
+        </div>
+    </div>
+</div>
 
             <div class="col-md-4">
                 <div class="border rounded p-3">

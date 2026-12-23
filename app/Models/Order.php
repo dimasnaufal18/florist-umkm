@@ -35,7 +35,6 @@ class Order extends Model
     {
         return [
             'delivery_date' => 'date',
-            'delivery_time' => 'datetime:H:i',
             'subtotal' => 'integer',
             'shipping_fee' => 'integer',
             'total_amount' => 'integer',
